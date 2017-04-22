@@ -1,0 +1,16 @@
+# Para Rodar O Servidor:
+
+   O Servidor está configurado para o ip 127.0.0.1:5000
+   Para executar o Servidor via terminal:
+   $ python3 main.py
+
+# Para Rodar O Cliente:
+
+   O Cliente está configurado para o ip 127.0.0.1:5000
+   Para executar o Cliente via terminal:
+
+   $ python3 Cliente\ CLI\ TEST.py <nome de usuário>
+   exemplo:
+   $ python3 Cliente\ CLI\ TEST.py exatasmente
+
+  
