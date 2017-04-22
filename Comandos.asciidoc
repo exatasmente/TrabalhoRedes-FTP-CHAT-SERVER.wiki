@@ -17,5 +17,5 @@
     $ /entrar <nome Canal>
     
     exemplo:
-    $ /entrar' Teste
+    $ /entrar Teste
 
