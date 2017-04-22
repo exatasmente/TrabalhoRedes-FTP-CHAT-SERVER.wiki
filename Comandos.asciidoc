@@ -1,0 +1,21 @@
+# Criar Canal:
+    
+    Para o Cliente criar um novo canal:
+    $ /criar <nome Canal>
+    
+    exemplo:
+    $ /criar Teste
+
+# Listar Canais:
+    
+    Para o Cliente Listar os canais:
+    $ /listar
+    
+# Entrar Canal:
+    
+    Para o Cliente entrar em um canal:
+    $ /entrar <nome Canal>
+    
+    exemplo:
+    $ /entrar' Teste
+
